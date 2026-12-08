@@ -14,8 +14,8 @@
 Forty-eight Drogarias Santa Rita pharmacies, a 1.2-million-row spreadsheet and a bank meeting on 15 March. Real SQL: the JOIN that multiplies, NULL that is not zero, the UPDATE without WHERE, the execution plan.
 
 <p align="center">
-  [![Preview](https://img.shields.io/badge/Pensar_Bem-preview-009739?style=for-the-badge)](https://www.pensarbem.com.br/sql-one)
-  [![Amazon](https://img.shields.io/badge/Amazon-buy-FF9900?style=for-the-badge)](https://www.amazon.com.br/dp/B0HQ4YCQMJ)
+  <a href="https://www.pensarbem.com.br/sql-one"><img src="https://img.shields.io/badge/Preview-Pensar_Bem-009739?style=for-the-badge" alt="Preview"></a>
+  <a href="https://www.amazon.com.br/dp/B0HQ4YCQMJ"><img src="https://img.shields.io/badge/Amazon-buy-FF9900?style=for-the-badge" alt="Amazon"></a>
 </p>
 
 ## Architecture
@@ -29,9 +29,9 @@ flowchart LR
 ```
 
 
-## How to follow the book
+## Run this
 
-The e-book teaches; this folder lets the program run. Open `../pt`, build the image and start a shell. Each chapter has an examples folder — the file **as it stood at that point in the story**, not the finished system.
+The book is at pensarbem.com.br. This folder is the lab: code from each page, in chapter order. Open `../pt`, build the image, start a shell.
 
 ```bash
 cd ../pt
@@ -39,10 +39,10 @@ docker compose up
 # PostgreSQL (and the scripts in dados/) start with compose
 ```
 
-In PowerShell the volume is `"${PWD}:/projeto"`. The final project, when present, is the whole system at the last chapter — useful once you have built the pieces.
+In PowerShell the volume is `"${PWD}:/projeto"`. If `projeto-final/` (or `projeto/`) is there, that is the system at the last chapter.
 
 
-Portuguese sources live in [`pt/`](../pt/). Chapter folders follow the book; `projeto-final/`, when present, is the system at the last chapter.
+Portuguese sources are in [`pt/`](../pt/). `capitulos/` follows the book. `projeto-final/`, if it's there, is the system at the last chapter.
 
 ## How this book connects
 
